@@ -5,11 +5,12 @@ import * as SplashScreen from 'expo-splash-screen';
 import * as React from 'react';
 import { useColorScheme } from 'react-native';
 import { Navigation } from './navigation';
+import "../global.css"
 
 Asset.loadAsync([
   ...NavigationAssets,
-  require('./assets/newspaper.png'),
-  require('./assets/bell.png'),
+  require('../assets/adaptive-icon.png'),
+  require('../assets/adaptive-icon.png'),
 ]);
 
 SplashScreen.preventAutoHideAsync();
